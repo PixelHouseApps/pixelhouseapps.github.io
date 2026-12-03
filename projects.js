@@ -1,0 +1,389 @@
+window.PRODUCTS=[
+  {
+    "name": "Instinct Lab",
+    "image": "assets/instinct.png",
+    "de": "Verhaltenssimulation & Experimente",
+    "en": "Behavior simulation & experiments",
+    "detailDe": "Erkunde das Verhalten einer virtuellen Maus. Erstelle Labyrinthe, verändere Hunger, Stress, Temperatur und Sinnesreize und vergleiche simulierte Messwerte. Statistik, Diagramme, Archiv, Vergleich, Heatmap und Laborhandbuch unterstützen die Experimente. Wissenschaftlich inspiriert, kein validiertes Forschungsinstrument. Android und Windows geplant.",
+    "detailEn": "Explore a virtual mouse’s behavior. Create mazes, adjust hunger, stress, temperature and sensory stimuli, and compare simulated measurements. Statistics, charts, archive, comparison, heatmap and a laboratory manual support experiments. Scientifically inspired, not a validated research instrument. Android and Windows planned.",
+    "id": "instinct-lab",
+    "kind": "development",
+    "screens": [
+      {
+        "image": "assets/screens/182909.webp",
+        "de": "Titelbild",
+        "en": "Title screen"
+      },
+      {
+        "image": "assets/screens/182933.webp",
+        "de": "Beobachtung",
+        "en": "Observation"
+      },
+      {
+        "image": "assets/screens/182956.webp",
+        "de": "Labyrinth-Editor",
+        "en": "Maze editor"
+      },
+      {
+        "image": "assets/screens/183100.webp",
+        "de": "Versuchsstatistik",
+        "en": "Experiment statistics"
+      },
+      {
+        "image": "assets/screens/183121.webp",
+        "de": "Simulationseinstellungen",
+        "en": "Simulation settings"
+      },
+      {
+        "image": "assets/screens/183146.webp",
+        "de": "Laborhandbuch",
+        "en": "Laboratory manual"
+      }
+    ]
+  },
+  {
+    "name": "Trashtopia",
+    "symbol": "♻",
+    "de": "Müll sammeln · sortieren · recyceln",
+    "en": "Collect · sort · recycle",
+    "detailDe": "Sammle Müll in einer bunten Pixel-Art-Welt, sortiere ihn und schalte weitere Mülltonnen frei. Richtige Mülltrennung bringt Punkte. Das Spiel befindet sich in Entwicklung.",
+    "detailEn": "Collect waste in a colorful pixel art world, sort it and unlock more bins. Correct sorting earns points. The game is in development.",
+    "id": "trashtopia",
+    "kind": "development",
+    "screens": [
+      {
+        "image": "assets/screens/183313.webp",
+        "de": "Titelbild",
+        "en": "Title screen"
+      },
+      {
+        "image": "assets/screens/183331.webp",
+        "de": "Spielansicht",
+        "en": "Gameplay"
+      },
+      {
+        "image": "assets/screens/183430.webp",
+        "de": "Pausenmenü",
+        "en": "Pause menu"
+      }
+    ],
+    "image": "assets/screens/183313.webp"
+  },
+  {
+    "name": "Broiler Stars",
+    "id": "broiler-stars",
+    "image": "assets/apps/broiler-stars.webp",
+    "kind": "game",
+    "de": "Arcade-Spiel",
+    "en": "Arcade game",
+    "url": "https://play.google.com/store/apps/details?id=com.broil.starsAds"
+  },
+  {
+    "name": "Caliper-Fett-Messung",
+    "id": "caliper-fett-messung",
+    "image": "assets/apps/caliper-fett-messung.webp",
+    "kind": "app",
+    "de": "Werkzeug zur Körperfettmessung",
+    "en": "Body fat measurement tool",
+    "url": "https://play.google.com/store/apps/details?id=com.Caliper.Fett.Messung"
+  },
+  {
+    "name": "Chicken Egg Industry",
+    "symbol": "🐔",
+    "de": "Produziere und verkaufe Eier und beschütze deinen Hühnerstall.",
+    "en": "Produce and sell eggs while protecting your chicken coop.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.Chicken.Egg.Industry",
+    "id": "chicken-egg-industry",
+    "image": "assets/apps/chicken-egg-industry.webp",
+    "kind": "game"
+  },
+  {
+    "name": "Dev Organizer",
+    "symbol": "▦",
+    "de": "Verwalte App-Projekte, Store-Links, Versionen und Update-Protokolle.",
+    "en": "Manage app projects, store links, versions and update logs.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.Dev.Organizer",
+    "id": "dev-organizer",
+    "image": "assets/apps/dev-organizer.webp",
+    "kind": "app",
+    "cover": "assets/covers/dev-organizer.webp",
+    "detailDe": "Organisiere deine App- und Spieleprojekte mit Store-Links, Versionen, Update-Protokollen und Suchfunktion. Deutsch und Englisch; die itch.io-Ausgabe bietet Downloads für mehrere Plattformen.",
+    "detailEn": "Organize app and game projects with store links, versions, update logs and search. German and English; the itch.io edition offers downloads for multiple platforms.",
+    "itchUrl": "https://markusschuetz.itch.io/dev-organizer-pc-version"
+  },
+  {
+    "name": "Digitaler Würfel",
+    "id": "digitaler-wurfel",
+    "image": "assets/apps/digitaler-wurfel.webp",
+    "kind": "app",
+    "de": "Digital würfeln",
+    "en": "Roll digital dice",
+    "url": "https://play.google.com/store/apps/details?id=com.digitaler.wuerfel"
+  },
+  {
+    "name": "European Country Clicker",
+    "symbol": "🌍",
+    "de": "Sammle Punkte für dein Land in einer gemeinsamen Online-Rangliste.",
+    "en": "Collect points for your country in a shared online leaderboard.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.country.clicker",
+    "id": "european-country-clicker",
+    "image": "assets/apps/european-country-clicker.webp",
+    "kind": "game"
+  },
+  {
+    "name": "Games4 Two",
+    "symbol": "🎮",
+    "de": "Pixel-Art-Spielesammlung für zwei Personen an einem Touchscreen.",
+    "en": "Pixel art game collection for two players sharing a touchscreen.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.Games4.Two",
+    "id": "games4-two",
+    "image": "assets/apps/games4-two.webp",
+    "kind": "game"
+  },
+  {
+    "name": "Lauftext Meister",
+    "symbol": "↔",
+    "de": "Erstelle Lauftexte mit anpassbarer Schrift, Farbe und Geschwindigkeit.",
+    "en": "Create scrolling text with adjustable font, color and speed.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.Lauftext.Meister",
+    "id": "lauftext-meister",
+    "image": "assets/apps/lauftext-meister.webp",
+    "kind": "app"
+  },
+  {
+    "name": "Link Master Android",
+    "symbol": "🔗",
+    "de": "Speichere, öffne und teile deine Links zentral.",
+    "en": "Save, open and share your links in one place.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.link.master.android",
+    "id": "link-master-android",
+    "image": "assets/apps/link-master-android.webp",
+    "kind": "app"
+  },
+  {
+    "name": "Lotto Geany",
+    "id": "lotto-geany",
+    "image": "assets/apps/lotto-geany.webp",
+    "kind": "app",
+    "de": "Lotto-Werkzeug",
+    "en": "Lottery tool",
+    "url": "https://play.google.com/store/apps/details?id=com.Lotto.Geany"
+  },
+  {
+    "name": "Lotto Simple App",
+    "id": "lotto-simple-app",
+    "image": "assets/apps/lotto-simple-app.webp",
+    "kind": "app",
+    "de": "Lotto-Werkzeug",
+    "en": "Lottery tool",
+    "url": "https://play.google.com/store/apps/details?id=com.Lotto.SimpleApp"
+  },
+  {
+    "name": "Lotto-Generator",
+    "id": "lotto-generator",
+    "image": "assets/apps/lotto-generator.webp",
+    "kind": "app",
+    "de": "Generiere Lottozahlen",
+    "en": "Generate lottery numbers",
+    "url": "https://play.google.com/store/apps/details?id=com.lotto.generatorAndroid"
+  },
+  {
+    "name": "Pixel House Geo Dash",
+    "id": "pixel-house-geo-dash",
+    "image": "assets/apps/pixel-house-geo-dash.webp",
+    "kind": "game",
+    "de": "Pixel-Art-Spiel",
+    "en": "Pixel art game",
+    "url": "https://play.google.com/store/apps/details?id=com.PixelHouse.GeoDash"
+  },
+  {
+    "name": "Pixel Key Quest",
+    "id": "pixel-key-quest",
+    "image": "assets/apps/pixel-key-quest.webp",
+    "kind": "game",
+    "de": "Pixel-Art-Spiel",
+    "en": "Pixel art game",
+    "url": "https://play.google.com/store/apps/details?id=com.Pixel.Key.Quest"
+  },
+  {
+    "name": "Pixel Slots - Retro Spin",
+    "symbol": "🎰",
+    "de": "Retro-Spielautomat mit virtuellen Münzen, ohne Echtgeldgewinne. PEGI 18.",
+    "en": "Retro slot machine with virtual coins, no real-money winnings. PEGI 18.",
+    "adult": true,
+    "url": "https://play.google.com/store/apps/details?id=com.pixelslots.retrospin",
+    "id": "pixel-slots-retro-spin",
+    "image": "assets/apps/pixel-slots-retro-spin.webp",
+    "kind": "game"
+  },
+  {
+    "name": "Schicksalskugel",
+    "id": "schicksalskugel",
+    "image": "assets/apps/schicksalskugel.webp",
+    "kind": "app",
+    "de": "Unterhaltung",
+    "en": "Entertainment",
+    "url": "https://play.google.com/store/apps/details?id=com.schicksals.kugel"
+  },
+  {
+    "name": "Simple Note",
+    "id": "simple-note",
+    "image": "assets/apps/simple-note.webp",
+    "kind": "app",
+    "de": "Notizen",
+    "en": "Notes",
+    "url": "https://play.google.com/store/apps/details?id=com.simpleNote.Android"
+  },
+  {
+    "name": "Songs of Europe",
+    "id": "songs-of-europe",
+    "image": "assets/apps/songs-of-europe.webp",
+    "kind": "app",
+    "de": "Musik und Europa",
+    "en": "Music and Europe",
+    "url": "https://play.google.com/store/apps/details?id=com.songof.europe"
+  },
+  {
+    "name": "Sort it out",
+    "symbol": "📦",
+    "de": "Sortiere Pakete, Briefe und Müll am immer schnelleren Fließband.",
+    "en": "Sort parcels, letters and waste on an increasingly fast conveyor belt.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.SortIt.Out",
+    "id": "sort-it-out",
+    "image": "assets/apps/sort-it-out.webp",
+    "kind": "game"
+  },
+  {
+    "name": "Space Fighter",
+    "id": "space-fighter",
+    "image": "assets/apps/space-fighter.webp",
+    "kind": "game",
+    "de": "Weltraumspiel",
+    "en": "Space game",
+    "url": "https://play.google.com/store/apps/details?id=com.pixelhouse.space.fighter"
+  },
+  {
+    "name": "Timer",
+    "id": "timer",
+    "image": "assets/apps/timer.webp",
+    "kind": "app",
+    "de": "Zeit messen",
+    "en": "Track time",
+    "url": "https://play.google.com/store/apps/details?id=com.Timer.Android"
+  },
+  {
+    "name": "Ultimative Pixel Clicker",
+    "symbol": "🍪",
+    "de": "Sammle Kekse, kaufe Verbesserungen und verteidige deinen Vorrat.",
+    "en": "Collect cookies, buy upgrades and defend your supply.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.Ultimate.Pixel.Clicker",
+    "id": "ultimative-pixel-clicker",
+    "image": "assets/apps/ultimative-pixel-clicker.webp",
+    "kind": "game"
+  },
+  {
+    "name": "Warship: Arena Zero",
+    "symbol": "⚓",
+    "de": "Steuere ein Kriegsschiff in einem Pixel-Art-Arcadespiel.",
+    "en": "Control a warship in a pixel art arcade game.",
+    "adult": false,
+    "url": "https://play.google.com/store/apps/details?id=com.Warship.Arena.Zero",
+    "id": "warship-arena-zero",
+    "image": "assets/apps/warship-arena-zero.webp",
+    "kind": "game"
+  },
+  {
+    "name": "Zähler App",
+    "id": "zahler-app",
+    "image": "assets/apps/zahler-app.webp",
+    "kind": "app",
+    "de": "Digitaler Zähler",
+    "en": "Digital counter",
+    "url": "https://play.google.com/store/apps/details?id=com.ZaehlerApp.Android"
+  },
+  {
+    "name": "Pixel House Android Tools",
+    "id": "pixel-house-android-tools-for-gdevelop",
+    "kind": "extension",
+    "de": "Native Android-Funktionen wie Benachrichtigungen, Kamera und Geräteinformationen.",
+    "en": "Native Android features including notifications, camera and device information.",
+    "version": "1.1.0",
+    "url": "https://markusschuetz.itch.io/pixel-house-android-tools-for-gdevelop",
+    "symbol": "✚",
+    "cover": "assets/covers/pixel-house-android-tools-for-gdevelop.webp",
+    "detailDe": "Ergänze GDevelop-Android-Projekte über Cordova um native Funktionen: Benachrichtigungen, Taschenlampe, Akkustatus, Geräteinformationen, Kamera sowie Screenshots und Teilen.",
+    "detailEn": "Add native features to GDevelop Android projects via Cordova: notifications, flashlight, battery status, device information, camera, screenshots and sharing."
+  },
+  {
+    "name": "Pixel House Calendar",
+    "id": "pixel-house-calendar",
+    "kind": "extension",
+    "de": "Kalender mit Tagesauswahl und blockierbaren Terminen.",
+    "en": "Calendar with day selection and blocked dates.",
+    "version": "1.1.0",
+    "url": "https://markusschuetz.itch.io/pixel-house-calendar",
+    "symbol": "✚",
+    "cover": "assets/covers/pixel-house-calendar.webp",
+    "detailDe": "Kalender für GDevelop mit Monatsnavigation, Tagesauswahl, speicherbarer Auswahl und blockierbaren Tagen. Markierungen und Hinweise machen gesperrte Termine sichtbar.",
+    "detailEn": "Calendar for GDevelop with month navigation, day selection, saved selection and blocked dates. Markers and messages identify unavailable dates."
+  },
+  {
+    "name": "Pixel House Game Time",
+    "id": "pixel-house-game-time",
+    "kind": "extension",
+    "de": "Spielzeit, Kalender und Tag-Nacht-System.",
+    "en": "Game time, calendar and day-night system.",
+    "version": "1.0.0",
+    "url": "https://markusschuetz.itch.io/pixel-house-game-time",
+    "symbol": "✚",
+    "cover": "assets/covers/pixel-house-game-time.webp",
+    "detailDe": "Steuere eine eigene Spielzeit mit Kalender, Zeitgeschwindigkeit, Pause und Zeitsprüngen. Speichere und lade den Zeitstand und nutze ihn für Tag-Nacht-Zyklen.",
+    "detailEn": "Control an in-game clock with calendar, time speed, pause and time skips. Save and restore game time and use it for day-night cycles."
+  },
+  {
+    "name": "Pixel House Time Pass",
+    "id": "pixel-house-time-pass",
+    "kind": "extension",
+    "de": "Persistente Zeiträume in Kalendermonaten.",
+    "en": "Persistent access periods in calendar months.",
+    "version": "",
+    "url": "https://markusschuetz.itch.io/pixel-house-time-pass",
+    "symbol": "✚",
+    "cover": "assets/covers/pixel-house-time-pass.webp",
+    "detailDe": "Verwalte mehrere unabhängige Freischaltzeiträume in ganzen Kalendermonaten. Ablaufdatum und verbleibende Tage bleiben auch bei geschlossener App relevant. Kostenlos verfügbar.",
+    "detailEn": "Manage independent access periods in whole calendar months. Expiry dates and remaining days continue to apply while the app is closed. Available free of charge."
+  },
+  {
+    "name": "Pixel House Idle / Offline Rewards",
+    "id": "pixel-house-idle-offline-rewards",
+    "kind": "extension",
+    "de": "Unabhängige Produzenten und Offline-Erträge.",
+    "en": "Independent producers and offline rewards.",
+    "version": "1.0.1",
+    "url": "https://markusschuetz.itch.io/pixel-house-idle-offline-rewards",
+    "symbol": "✚",
+    "cover": "assets/covers/pixel-house-idle-offline-rewards.webp",
+    "detailDe": "Berechne Offline-Erträge für unabhängige Produzenten mit eigenen Zeitintervallen. Passe Erträge an, pausiere Produktionen und begrenze die anrechenbare Offline-Zeit. Für Idle-, Tycoon- und Aufbauspiele.",
+    "detailEn": "Calculate offline rewards for independent producers with individual intervals. Adjust income, pause production and cap eligible offline time. For idle, tycoon and management games."
+  },
+{
+  "name": "Pixel House AdMob Consent",
+  "id": "pixel-house-admob-consent",
+  "kind": "extension",
+  "version": "1.0.3",
+  "symbol": "✚",
+  "comingSoon": true,
+  "de": "AdMob-Einwilligung und Datenschutzoptionen für Android.",
+  "en": "AdMob consent and privacy options for Android.",
+  "detailDe": "Die GDevelop-Erweiterung bietet 16 Funktionen (3 Aktionen, 8 Bedingungen und 5 Ausdrücke) für Einwilligung, Datenschutzoptionen, Diagnose und Tests. Im getesteten regulären Android-Export wird das vorhandene native Consent-Plugin genutzt. Eine kostenlose Veröffentlichung ist geplant.",
+  "detailEn": "This GDevelop extension provides 16 functions (3 actions, 8 conditions and 5 expressions) for consent, privacy options, diagnostics and testing. The tested standard Android export uses the existing native consent plugin. A free release is planned."
+}
+];
