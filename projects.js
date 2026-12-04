@@ -385,5 +385,17 @@ window.PRODUCTS=[
   "en": "AdMob consent and privacy options for Android.",
   "detailDe": "Die GDevelop-Erweiterung bietet 16 Funktionen (3 Aktionen, 8 Bedingungen und 5 Ausdrücke) für Einwilligung, Datenschutzoptionen, Diagnose und Tests. Im getesteten regulären Android-Export wird das vorhandene native Consent-Plugin genutzt. Eine kostenlose Veröffentlichung ist geplant.",
   "detailEn": "This GDevelop extension provides 16 functions (3 actions, 8 conditions and 5 expressions) for consent, privacy options, diagnostics and testing. The tested standard Android export uses the existing native consent plugin. A free release is planned."
+},
+{
+  "name": "Pixel House App Protection",
+  "id": "pixel-house-app-protection",
+  "kind": "extension",
+  "de": "Native Paketnamen- und SHA-256-Signaturprüfung für Android-Apps.",
+  "en": "Native package name and SHA-256 signature checks for Android apps.",
+  "url": "https://markusschuetz.itch.io/pixel-house-app-protection",
+  "symbol": "✚",
+  "cover": "assets/covers/pixel-house-app-protection.webp",
+  "detailDe": "Die GDevelop-Erweiterung hilft, unerlaubtes App-Cloning und gewöhnliche APK-Manipulationen anhand des Paketnamens und des Signaturzertifikats zu erkennen. Die native Prüfung arbeitet offline. Sie ist kein vollständiger Kopierschutz. Hinweise zur Einrichtung und zum Android-Build findest du auf itch.io.",
+  "detailEn": "This GDevelop extension helps detect unauthorized app cloning and common APK modifications by checking the package name and signing certificate. Native checks work offline. It is not complete copy protection. See itch.io for setup and Android build instructions."
 }
 ];
