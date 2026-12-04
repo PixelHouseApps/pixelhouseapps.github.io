@@ -4,10 +4,12 @@ window.PRODUCTS=[
     "image": "assets/instinct.png",
     "de": "Verhaltenssimulation & Experimente",
     "en": "Behavior simulation & experiments",
-    "detailDe": "Erkunde das Verhalten einer virtuellen Maus. Erstelle Labyrinthe, verändere Hunger, Stress, Temperatur und Sinnesreize und vergleiche simulierte Messwerte. Statistik, Diagramme, Archiv, Vergleich, Heatmap und Laborhandbuch unterstützen die Experimente. Wissenschaftlich inspiriert, kein validiertes Forschungsinstrument. Android und Windows geplant.",
-    "detailEn": "Explore a virtual mouse’s behavior. Create mazes, adjust hunger, stress, temperature and sensory stimuli, and compare simulated measurements. Statistics, charts, archive, comparison, heatmap and a laboratory manual support experiments. Scientifically inspired, not a validated research instrument. Android and Windows planned.",
+    "detailDe": "Erkunde das Verhalten einer virtuellen Maus. Erstelle Labyrinthe, verändere Hunger, Stress, Temperatur und Sinnesreize und vergleiche simulierte Messwerte. Statistik, Diagramme, Archiv, Vergleich, Heatmap und Laborhandbuch unterstützen die Experimente. Wissenschaftlich inspiriert, kein validiertes Forschungsinstrument. Windows-Version 1.0.0 auf itch.io erhältlich, werbefrei und offline spielbar. Android in Entwicklung; Steam geplant.",
+    "detailEn": "Explore a virtual mouse’s behavior. Create mazes, adjust hunger, stress, temperature and sensory stimuli, and compare simulated measurements. Statistics, charts, archive, comparison, heatmap and a laboratory manual support experiments. Scientifically inspired, not a validated research instrument. Windows version 1.0.0 available on itch.io, ad-free and playable offline. Android in development; Steam planned.",
     "id": "instinct-lab",
-    "kind": "development",
+    "kind": "pcgame",
+    "version": "1.0.0",
+    "itchUrl": "https://markusschuetz.itch.io/instinct-lab",
     "screens": [
       {
         "image": "assets/screens/182909.webp",
