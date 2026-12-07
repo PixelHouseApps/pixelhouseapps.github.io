@@ -379,6 +379,8 @@ window.PRODUCTS=[
 {
   "name": "Pixel House AdMob Consent",
   "id": "pixel-house-admob-consent",
+  "url": "https://markusschuetz.itch.io/pixel-house-admob-consent",
+  "cover": "assets/covers/pixel-house-admob-consent.webp",
   "kind": "extension",
   "version": "1.0.4",
   "symbol": "✚",
