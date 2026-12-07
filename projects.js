@@ -380,13 +380,16 @@ window.PRODUCTS=[
   "name": "Pixel House AdMob Consent",
   "id": "pixel-house-admob-consent",
   "kind": "extension",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "symbol": "✚",
-  "comingSoon": true,
-  "de": "AdMob-Einwilligung und Datenschutzoptionen für Android.",
-  "en": "AdMob consent and privacy options for Android.",
-  "detailDe": "Die GDevelop-Erweiterung bietet 16 Funktionen (3 Aktionen, 8 Bedingungen und 5 Ausdrücke) für Einwilligung, Datenschutzoptionen, Diagnose und Tests. Im getesteten regulären Android-Export wird das vorhandene native Consent-Plugin genutzt. Eine kostenlose Veröffentlichung ist geplant.",
-  "detailEn": "This GDevelop extension provides 16 functions (3 actions, 8 conditions and 5 expressions) for consent, privacy options, diagnostics and testing. The tested standard Android export uses the existing native consent plugin. A free release is planned."
+  "openSource": true,
+  "github": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent",
+  "extensionDownload": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent/raw/HEAD/extension/PixelHouseAdMobConsent_1.0.4.json",
+  "demoDownload": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent/raw/HEAD/demo/Pixel_House_AdMob_Consent_Demo_1.0.4.zip",
+  "de": "Kostenlose AdMob-Einwilligung und Datenschutzoptionen für Android.",
+  "en": "Free AdMob consent and privacy options for Android.",
+  "detailDe": "Kostenlose Open-Source-Erweiterung unter MIT-Lizenz mit 16 Funktionen (3 Aktionen, 8 Bedingungen und 5 Ausdrücke). Unterstützt den UMP-Einwilligungsdialog, Datenschutzoptionen, Werbefreigabe, Diagnose und Tests. Bei einem fehlgeschlagenen Consent-Update wird die native Werbefreigabe berücksichtigt, auch bei zuvor gespeicherter Einwilligung. Die Werbefreigabe ist kein Nachweis personalisierter Einwilligung. Im getesteten regulären Android-Export ist keine manuelle Cordova-Installation erforderlich. Ein Demo-Projekt ist enthalten.",
+  "detailEn": "Free open-source extension under the MIT license with 16 functions (3 actions, 8 conditions and 5 expressions). Supports the UMP consent form, privacy options, ad request permission, diagnostics and testing. If a consent update fails, native ad request permission is respected, including previously stored consent. Ad request permission is not proof of personalized consent. No manual Cordova installation is required in the tested standard Android export. A demo project is included."
 },
 {
   "name": "Pixel House App Protection",
