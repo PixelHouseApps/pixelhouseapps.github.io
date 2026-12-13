@@ -1,5 +1,15 @@
 window.PRODUCTS=[
   {
+    "name": "GDroid Builder",
+    "id": "gdroid-builder",
+    "kind": "tool",
+    "image": "assets/gdroid-builder/icon.webp",
+    "de": "Lokale Android-Builds für GDevelop",
+    "en": "Local Android builds for GDevelop",
+    "version": "0.6.63",
+    "itchUrl": "https://markusschuetz.itch.io/gdroid-builder"
+  },
+  {
     "name": "Instinct Lab",
     "image": "assets/instinct.png",
     "de": "Verhaltenssimulation & Experimente",
