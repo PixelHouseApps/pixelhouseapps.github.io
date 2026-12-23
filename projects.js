@@ -14,8 +14,8 @@ window.PRODUCTS=[
     "image": "assets/instinct.png",
     "de": "Verhaltenssimulation & Experimente",
     "en": "Behavior simulation & experiments",
-    "detailDe": "Erkunde das Verhalten einer virtuellen Maus. Erstelle Labyrinthe, verändere Hunger, Stress, Temperatur und Sinnesreize und vergleiche simulierte Messwerte. Statistik, Diagramme, Archiv, Vergleich, Heatmap und Laborhandbuch unterstützen die Experimente. Wissenschaftlich inspiriert, kein validiertes Forschungsinstrument. Windows-Version 1.0.0 auf itch.io erhältlich, werbefrei und offline spielbar. Android in Entwicklung; Steam geplant.",
-    "detailEn": "Explore a virtual mouse’s behavior. Create mazes, adjust hunger, stress, temperature and sensory stimuli, and compare simulated measurements. Statistics, charts, archive, comparison, heatmap and a laboratory manual support experiments. Scientifically inspired, not a validated research instrument. Windows version 1.0.0 available on itch.io, ad-free and playable offline. Android in development; Steam planned.",
+    "detailDe": "Erkunde das Verhalten einer virtuellen Maus. Erstelle Labyrinthe, verändere Hunger, Stress, Temperatur und Sinnesreize und vergleiche simulierte Messwerte. Statistik, Diagramme, Archiv, Vergleich, Heatmap und Laborhandbuch unterstützen die Experimente. Wissenschaftlich inspiriert, kein validiertes Forschungsinstrument. Windows-Version 1.0.0 auf itch.io erhältlich, werbefrei und offline spielbar. Android auf Google Play veröffentlicht; Steam geplant.",
+    "detailEn": "Explore a virtual mouse’s behavior. Create mazes, adjust hunger, stress, temperature and sensory stimuli, and compare simulated measurements. Statistics, charts, archive, comparison, heatmap and a laboratory manual support experiments. Scientifically inspired, not a validated research instrument. Windows version 1.0.0 available on itch.io, ad-free and playable offline. Android released on Google Play; Steam planned.",
     "id": "instinct-lab",
     "kind": "pcgame",
     "version": "1.0.0",
@@ -50,6 +50,43 @@ window.PRODUCTS=[
         "image": "assets/screens/183146.webp",
         "de": "Laborhandbuch",
         "en": "Laboratory manual"
+      }
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.instinct.lab&hl=de"
+  },
+  {
+    "name": "Intelligenter Einkaufszettel",
+    "id": "intelligenter-einkaufszettel",
+    "kind": "app",
+    "image": "assets/apps/intelligenter-einkaufszettel.webp",
+    "de": "Einkaufslisten per Sprache erstellen, abhaken und vorlesen lassen.",
+    "en": "Create shopping lists by voice, check off items and listen to your list.",
+    "detailDe": "Erstelle Einkaufszettel bequem per Sprache oder manuell. Kurze Pausen zwischen gesprochenen Artikeln und ein Signalton unterstützen die Eingabe. Bearbeite und speichere mehrere Listen, hake eingekaufte Artikel ab, passe die Schriftgröße an und lasse dir deine Liste vorlesen. Die Listen werden lokal gespeichert. Die App ist für den deutschen Markt vorgesehen.",
+    "detailEn": "Create shopping lists by voice or manually. Short pauses between spoken items and an audible signal help with input. Edit and save multiple lists, check off purchased items, adjust the font size and listen to your list. Lists are stored locally. The app is intended for the German market.",
+    "version": "1.0.0",
+    "comingSoon": true,
+    "privacyDraft": true,
+    "portraitScreens": true,
+    "screens": [
+      {
+        "image": "assets/intelligenter-einkaufszettel/start.webp",
+        "de": "Startmenü",
+        "en": "Main menu"
+      },
+      {
+        "image": "assets/intelligenter-einkaufszettel/sprache.webp",
+        "de": "Eingabe per Sprache oder Tastatur",
+        "en": "Voice or keyboard input"
+      },
+      {
+        "image": "assets/intelligenter-einkaufszettel/liste.webp",
+        "de": "Einkaufsliste zum Abhaken",
+        "en": "Shopping checklist"
+      },
+      {
+        "image": "assets/intelligenter-einkaufszettel/hilfe.webp",
+        "de": "Integrierte Hilfe",
+        "en": "Built-in help"
       }
     ]
   },
@@ -386,33 +423,33 @@ window.PRODUCTS=[
     "detailDe": "Berechne Offline-Erträge für unabhängige Produzenten mit eigenen Zeitintervallen. Passe Erträge an, pausiere Produktionen und begrenze die anrechenbare Offline-Zeit. Für Idle-, Tycoon- und Aufbauspiele.",
     "detailEn": "Calculate offline rewards for independent producers with individual intervals. Adjust income, pause production and cap eligible offline time. For idle, tycoon and management games."
   },
-{
-  "name": "Pixel House AdMob Consent",
-  "id": "pixel-house-admob-consent",
-  "url": "https://markusschuetz.itch.io/pixel-house-admob-consent",
-  "cover": "assets/covers/pixel-house-admob-consent.webp",
-  "kind": "extension",
-  "version": "1.0.4",
-  "symbol": "✚",
-  "openSource": true,
-  "github": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent",
-  "extensionDownload": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent/raw/HEAD/extension/PixelHouseAdMobConsent_1.0.4.json",
-  "demoDownload": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent/raw/HEAD/demo/Pixel_House_AdMob_Consent_Demo_1.0.4.zip",
-  "de": "Kostenlose AdMob-Einwilligung und Datenschutzoptionen für Android.",
-  "en": "Free AdMob consent and privacy options for Android.",
-  "detailDe": "Kostenlose Open-Source-Erweiterung unter MIT-Lizenz mit 16 Funktionen (3 Aktionen, 8 Bedingungen und 5 Ausdrücke). Unterstützt den UMP-Einwilligungsdialog, Datenschutzoptionen, Werbefreigabe, Diagnose und Tests. Bei einem fehlgeschlagenen Consent-Update wird die native Werbefreigabe berücksichtigt, auch bei zuvor gespeicherter Einwilligung. Die Werbefreigabe ist kein Nachweis personalisierter Einwilligung. Im getesteten regulären Android-Export ist keine manuelle Cordova-Installation erforderlich. Ein Demo-Projekt ist enthalten.",
-  "detailEn": "Free open-source extension under the MIT license with 16 functions (3 actions, 8 conditions and 5 expressions). Supports the UMP consent form, privacy options, ad request permission, diagnostics and testing. If a consent update fails, native ad request permission is respected, including previously stored consent. Ad request permission is not proof of personalized consent. No manual Cordova installation is required in the tested standard Android export. A demo project is included."
-},
-{
-  "name": "Pixel House App Protection",
-  "id": "pixel-house-app-protection",
-  "kind": "extension",
-  "de": "Native Paketnamen- und SHA-256-Signaturprüfung für Android-Apps.",
-  "en": "Native package name and SHA-256 signature checks for Android apps.",
-  "url": "https://markusschuetz.itch.io/pixel-house-app-protection",
-  "symbol": "✚",
-  "cover": "assets/covers/pixel-house-app-protection.webp",
-  "detailDe": "Die GDevelop-Erweiterung hilft, unerlaubtes App-Cloning und gewöhnliche APK-Manipulationen anhand des Paketnamens und des Signaturzertifikats zu erkennen. Die native Prüfung arbeitet offline. Sie ist kein vollständiger Kopierschutz. Hinweise zur Einrichtung und zum Android-Build findest du auf itch.io.",
-  "detailEn": "This GDevelop extension helps detect unauthorized app cloning and common APK modifications by checking the package name and signing certificate. Native checks work offline. It is not complete copy protection. See itch.io for setup and Android build instructions."
-}
+  {
+    "name": "Pixel House AdMob Consent",
+    "id": "pixel-house-admob-consent",
+    "url": "https://markusschuetz.itch.io/pixel-house-admob-consent",
+    "cover": "assets/covers/pixel-house-admob-consent.webp",
+    "kind": "extension",
+    "version": "1.0.4",
+    "symbol": "✚",
+    "openSource": true,
+    "github": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent",
+    "extensionDownload": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent/raw/HEAD/extension/PixelHouseAdMobConsent_1.0.4.json",
+    "demoDownload": "https://github.com/PixelHouseApps/PixelHouseAdMobConsent/raw/HEAD/demo/Pixel_House_AdMob_Consent_Demo_1.0.4.zip",
+    "de": "Kostenlose AdMob-Einwilligung und Datenschutzoptionen für Android.",
+    "en": "Free AdMob consent and privacy options for Android.",
+    "detailDe": "Kostenlose Open-Source-Erweiterung unter MIT-Lizenz mit 16 Funktionen (3 Aktionen, 8 Bedingungen und 5 Ausdrücke). Unterstützt den UMP-Einwilligungsdialog, Datenschutzoptionen, Werbefreigabe, Diagnose und Tests. Bei einem fehlgeschlagenen Consent-Update wird die native Werbefreigabe berücksichtigt, auch bei zuvor gespeicherter Einwilligung. Die Werbefreigabe ist kein Nachweis personalisierter Einwilligung. Im getesteten regulären Android-Export ist keine manuelle Cordova-Installation erforderlich. Ein Demo-Projekt ist enthalten.",
+    "detailEn": "Free open-source extension under the MIT license with 16 functions (3 actions, 8 conditions and 5 expressions). Supports the UMP consent form, privacy options, ad request permission, diagnostics and testing. If a consent update fails, native ad request permission is respected, including previously stored consent. Ad request permission is not proof of personalized consent. No manual Cordova installation is required in the tested standard Android export. A demo project is included."
+  },
+  {
+    "name": "Pixel House App Protection",
+    "id": "pixel-house-app-protection",
+    "kind": "extension",
+    "de": "Native Paketnamen- und SHA-256-Signaturprüfung für Android-Apps.",
+    "en": "Native package name and SHA-256 signature checks for Android apps.",
+    "url": "https://markusschuetz.itch.io/pixel-house-app-protection",
+    "symbol": "✚",
+    "cover": "assets/covers/pixel-house-app-protection.webp",
+    "detailDe": "Die GDevelop-Erweiterung hilft, unerlaubtes App-Cloning und gewöhnliche APK-Manipulationen anhand des Paketnamens und des Signaturzertifikats zu erkennen. Die native Prüfung arbeitet offline. Sie ist kein vollständiger Kopierschutz. Hinweise zur Einrichtung und zum Android-Build findest du auf itch.io.",
+    "detailEn": "This GDevelop extension helps detect unauthorized app cloning and common APK modifications by checking the package name and signing certificate. Native checks work offline. It is not complete copy protection. See itch.io for setup and Android build instructions."
+  }
 ];
