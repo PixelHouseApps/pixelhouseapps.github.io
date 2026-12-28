@@ -8,8 +8,7 @@ window.PRODUCTS=[
     "en": "Crop screenshots and photos with ease.",
     "detailDe": "Zuschneiden. Speichern. Fertig. Öffne einen Screenshot über den Android-Bearbeitungsdialog oder wähle ein Bild direkt in der App. Markiere den gewünschten Bereich, speichere das ganze Bild oder den Ausschnitt als PNG oder teile ihn. Bei einem erkannten neuen Screenshot kann nach erfolgreichem Speichern und deiner Bestätigung das Original gelöscht werden (abhängig vom Gerät und ab Android 11). Über die App ausgewählte Originalbilder bleiben erhalten. Kostenlos, werbefrei, ohne Konto und ohne Internetberechtigung. Android 8 oder neuer; Deutsch und Englisch.",
     "detailEn": "Crop. Save. Done. Open a screenshot via the Android edit dialog or select an image directly in the app. Mark the area you need, save the full image or selection as PNG, or share it. For recognized recent screenshots, the original can optionally be deleted after saving and your confirmation (device dependent, Android 11 or later). Original images selected within the app are retained. Free, ad-free, no account and no internet permission. Android 8 or later; German and English.",
-    "version": "1.0.0",
-    "comingSoon": true,
+    "version": "1.0.1",
     "url": "https://play.google.com/store/apps/details?id=com.pixelhouse.screenshotcutter",
     "portraitScreens": true,
     "screens": [
@@ -104,7 +103,7 @@ window.PRODUCTS=[
     "detailDe": "Erstelle Einkaufszettel bequem per Sprache oder manuell. Kurze Pausen zwischen gesprochenen Artikeln und ein Signalton unterstützen die Eingabe. Bearbeite und speichere mehrere Listen, hake eingekaufte Artikel ab, passe die Schriftgröße an und lasse dir deine Liste vorlesen. Die Listen werden lokal gespeichert. Die App ist für den deutschen Markt vorgesehen.",
     "detailEn": "Create shopping lists by voice or manually. Short pauses between spoken items and an audible signal help with input. Edit and save multiple lists, check off purchased items, adjust the font size and listen to your list. Lists are stored locally. The app is intended for the German market.",
     "version": "1.0.0",
-    "comingSoon": true,
+    "url": "https://play.google.com/store/apps/details?id=com.intelligenter.Einkaufszettel&hl=de",
     "privacyDraft": true,
     "portraitScreens": true,
     "screens": [
