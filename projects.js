@@ -104,7 +104,6 @@ window.PRODUCTS=[
     "detailEn": "Create shopping lists by voice or manually. Short pauses between spoken items and an audible signal help with input. Edit and save multiple lists, check off purchased items, adjust the font size and listen to your list. Lists are stored locally. The app is intended for the German market.",
     "version": "1.0.0",
     "url": "https://play.google.com/store/apps/details?id=com.intelligenter.Einkaufszettel&hl=de",
-    "privacyDraft": true,
     "portraitScreens": true,
     "screens": [
       {
