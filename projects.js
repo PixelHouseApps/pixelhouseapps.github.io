@@ -1,5 +1,45 @@
 window.PRODUCTS=[
   {
+    "name": "Screenshot Cutter",
+    "id": "screenshot-cutter",
+    "kind": "app",
+    "image": "assets/apps/screenshot-cutter.webp",
+    "de": "Screenshots und Fotos einfach zuschneiden.",
+    "en": "Crop screenshots and photos with ease.",
+    "detailDe": "Zuschneiden. Speichern. Fertig. Öffne einen Screenshot über den Android-Bearbeitungsdialog oder wähle ein Bild direkt in der App. Markiere den gewünschten Bereich, speichere das ganze Bild oder den Ausschnitt als PNG oder teile ihn. Bei einem erkannten neuen Screenshot kann nach erfolgreichem Speichern und deiner Bestätigung das Original gelöscht werden (abhängig vom Gerät und ab Android 11). Über die App ausgewählte Originalbilder bleiben erhalten. Kostenlos, werbefrei, ohne Konto und ohne Internetberechtigung. Android 8 oder neuer; Deutsch und Englisch.",
+    "detailEn": "Crop. Save. Done. Open a screenshot via the Android edit dialog or select an image directly in the app. Mark the area you need, save the full image or selection as PNG, or share it. For recognized recent screenshots, the original can optionally be deleted after saving and your confirmation (device dependent, Android 11 or later). Original images selected within the app are retained. Free, ad-free, no account and no internet permission. Android 8 or later; German and English.",
+    "version": "1.0.0",
+    "comingSoon": true,
+    "url": "https://play.google.com/store/apps/details?id=com.pixelhouse.screenshotcutter",
+    "portraitScreens": true,
+    "screens": [
+      {
+        "image": "assets/screenshot-cutter/full-de.webp",
+        "imageEn": "assets/screenshot-cutter/full-en.webp",
+        "de": "Gesamtes Bild",
+        "en": "Full image"
+      },
+      {
+        "image": "assets/screenshot-cutter/crop-de.webp",
+        "imageEn": "assets/screenshot-cutter/crop-en.webp",
+        "de": "Bildausschnitt auswählen",
+        "en": "Select an area"
+      },
+      {
+        "image": "assets/screenshot-cutter/result-de.webp",
+        "imageEn": "assets/screenshot-cutter/result-en.webp",
+        "de": "Gespeicherter Ausschnitt",
+        "en": "Saved crop"
+      },
+      {
+        "image": "assets/screenshot-cutter/delete-de.webp",
+        "imageEn": "assets/screenshot-cutter/delete-en.webp",
+        "de": "Optionale Löschung des Originals",
+        "en": "Optional deletion of original"
+      }
+    ]
+  },
+  {
     "name": "GDroid Builder",
     "id": "gdroid-builder",
     "kind": "tool",
